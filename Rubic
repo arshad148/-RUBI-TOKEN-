@@ -1,0 +1,9 @@
+git remote add origin https://github.com/arshad148/-RUBI-TOKEN-.git
+git branch -M main
+git push -u origin mainecho "# -RUBI-TOKEN-" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/arshad148/-RUBI-TOKEN-.git
+git push -u origin mainhttps://github.com/arshad148/-RUBI-TOKEN-.git
